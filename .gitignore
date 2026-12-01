@@ -1,0 +1,6 @@
+# Build output
+build/
+*.elf
+
+# macOS
+.DS_Store
